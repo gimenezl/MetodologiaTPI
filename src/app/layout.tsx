@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import Script from 'next/script'
 import { Toaster } from 'sonner'
 import { AuthProvider } from '@/context/AuthContext'
 import './globals.css'
@@ -42,6 +43,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             }}
           />
         </AuthProvider>
+        <Script src="/made-by.js" strategy="afterInteractive" />
       </body>
     </html>
   )

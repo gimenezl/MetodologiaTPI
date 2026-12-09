@@ -129,9 +129,20 @@ export function Footer() {
         </div>
 
         <div className="border-t border-white/10 mt-12 pt-8 flex flex-col sm:flex-row justify-between items-center gap-4">
-          <p className="text-neutral-400 text-xs">
-            {year} Educar para Transformar. Todos los derechos reservados.
-          </p>
+          <div className="flex flex-col items-center gap-1 sm:flex-row sm:gap-3">
+            <p className="text-neutral-400 text-xs">
+              {year} Educar para Transformar. Todos los derechos reservados.
+            </p>
+            <made-by
+              label="made by"
+              lang="es"
+              className="text-neutral-300 text-xs [--made-by-font:var(--font-body)] [--made-by-size:0.75rem] [&::part(name)]:pointer-events-none"
+            >
+              <a href="https://wa.me/5493794794508" target="_blank" rel="noopener">
+                made by gimenezl
+              </a>
+            </made-by>
+          </div>
           <p className="text-neutral-400 text-xs">
             Desarrollado por el equipo LAMA — UTN FRRE
           </p>
